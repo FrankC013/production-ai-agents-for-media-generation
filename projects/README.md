@@ -34,19 +34,21 @@ Research does not require the Standard agent architecture, two GPU models, or th
 
 ## Peer review
 
-Choose one submission attempt on the course platform and submit your public GitHub repository and the commit you want reviewed. State your track in your repository README and point reviewers to the run instructions and evidence.
+Choose a submission attempt for your track and submit your public GitHub repository and the commit you want reviewed. State your track in your repository README and point reviewers to the run instructions and evidence.
 
 After the submission deadline, the platform assigns you three other projects to review. Open each submitted commit, use the [project evaluation criteria](#project-evaluation-criteria) for its track, and write feedback that explains your scores. Other participants review your project in the same way. Complete your reviews by the deadline for the attempt you chose.
 
-Complete your assigned reviews and earn the minimum total project score to pass. The live scoring form currently shows the Standard criteria. The Research criteria below describe how to assess that track.
+Complete your assigned reviews and earn the minimum total project score to pass. Each attempt uses the evaluation criteria for its track.
 
 ## Submission dates
 
-| Attempt | Submit by | Review three projects by |
-| --- | --- | --- |
-| [Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0) | 7 Jan 2027 | 12 Jan 2027 |
-| [Attempt 1](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-1) | 15 Jan 2027 | 22 Jan 2027 |
-| [Attempt 2](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-2) | 29 Jan 2027 | 5 Feb 2027 |
+| Track | Attempt | Submit by | Review three projects by |
+| --- | --- | --- | --- |
+| Standard | [Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0) | 7 Jan 2027 | 12 Jan 2027 |
+| Standard | [Attempt 1](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-1) | 15 Jan 2027 | 22 Jan 2027 |
+| Standard | [Attempt 2](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-2) | 29 Jan 2027 | 5 Feb 2027 |
+| Research | [Research Attempt 1](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-1) ([evaluation criteria](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-1/criteria)) | 15 Jan 2027 | 22 Jan 2027 |
+| Research | [Research Attempt 2](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-2) ([evaluation criteria](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-2/criteria)) | 29 Jan 2027 | 5 Feb 2027 |
 
 All deadlines are at 23:59:59 UTC.
 
