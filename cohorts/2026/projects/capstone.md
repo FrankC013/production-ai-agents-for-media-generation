@@ -16,8 +16,9 @@ Bring your own records: a CSV or JSONL file with an id column.
 
 The Standard rubric has 11 criteria worth up to 2 points each, for a maximum of 22. Image, audio and video generation earn points separately. You can pass with fewer than three media types if you earn a sufficient total score. To pass, submit your project, review 3 peers, and share your work publicly.
 
-There are two attempts. Submission and peer-review deadlines are 23:59:59 UTC:
+There are three attempts. Submission and peer-review deadlines are 23:59:59 UTC:
 
+* Attempt 0: submit by 7 Jan 2027, review peers by 12 Jan 2027
 * Attempt 1: submit by 15 Jan 2027, review peers by 22 Jan 2027
 * Attempt 2: submit by 29 Jan 2027, review peers by 5 Feb 2027
 

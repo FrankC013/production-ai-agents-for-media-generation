@@ -1,6 +1,6 @@
 # Capstone Project: Production Multimodal Agent
 
-Build a project that generates media and share it publicly. The capstone starts in Module 1. Submit your first attempt by 15 Jan 2027.
+Build a project that generates media and share it publicly. The capstone starts in Module 1. The earliest submission is [Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0), due 7 Jan 2027.
 
 ## Two tracks
 
@@ -39,6 +39,7 @@ Use the [Capstone Proposal Template](proposal-template.md) to plan your idea or 
 * Start: Module 1 (three weeks, Mon 16 Nov – Sun 6 Dec 2026) — pick your records and get the first GPU generation working
 * Modules 2–4 (weekly): Mon 7 – Sun 27 Dec 2026
 * Teaching ends: Sun 27 Dec 2026
+* Attempt 0: submit by 7 Jan 2027; complete peer reviews by 12 Jan 2027
 * Attempt 1: submit by 15 Jan 2027; complete peer reviews by 22 Jan 2027
 * Attempt 2: submit by 29 Jan 2027; complete final peer reviews by 5 Feb 2027
 * Submission and peer-review deadlines are 23:59:59 UTC on the dates above.

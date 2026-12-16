@@ -72,6 +72,8 @@ All times are CET. Modules run Monday to Sunday. More on this cohort: [cohorts/2
 | Mon 7 - Sun 13 Dec 2026 | [**Module 2: Multi-Agent Media Workflows**](02-multi-agent-media-workflows/README.md) | Homework 2, due Mon 21 Dec |
 | Mon 14 - Sun 20 Dec 2026 | [**Module 3: Batch Media Generation at Scale**](03-batch-media-generation-at-scale/README.md) | Homework 3, due Mon 21 Dec |
 | Mon 21 - Sun 27 Dec 2026 | [**Module 4: Evaluation, Observability and Production**](04-evaluation-observability-production/README.md) | Capstone brief |
+| Thu 7 Jan 2027 | [Capstone submission, Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0) | Capstone |
+| Tue 12 Jan 2027 | Peer review, Attempt 0 | Capstone |
 | Fri 15 Jan 2027 | Capstone submission, Attempt 1 | Capstone |
 | Fri 22 Jan 2027 | Peer review, Attempt 1 | Capstone |
 | Fri 29 Jan 2027 | Capstone submission, Attempt 2 | Capstone |
@@ -143,7 +145,7 @@ Mon 21 - Sun 27 Dec 2026 · Measure → Improve → Understand → Decide
 
 ### [Capstone Project](/projects)
 
-Choose the Standard track to follow the course modules or the Research track to run a media generation experiment. In both tracks, generate media on Nebius Serverless AI and share your work publicly. Write your proposal in Module 1. Submit your project by Fri 15 Jan 2027 and then review your peers' projects.
+Choose the Standard track to follow the course modules or the Research track to run a media generation experiment. In both tracks, generate media on Nebius Serverless AI and share your work publicly. Write your proposal in Module 1. The earliest submission deadline is Thu 7 Jan 2027 (Attempt 0). Pick an attempt, submit your project, and review your peers' projects.
 
 <p align="center">
   <img src="images/capstone-requirements.png" alt="Capstone requirements: an agent with 2+ tools, an async GPU workload, assets in object storage, an eval suite, tracing, an SLO, a cost report, and proof that a killed run resumes without redoing finished work" width="100%">
