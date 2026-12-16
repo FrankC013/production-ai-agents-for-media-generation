@@ -1,6 +1,6 @@
-# Capstone Proposal Template (One Page)
+# Optional Capstone Proposal Template (One Page)
 
-Copy this template to draft your capstone proposal at the end of Module 1. See the full [Capstone Project requirements](README.md) for the final submission checklist and peer-review rubric.
+Copy this template if it helps you plan your capstone. You can keep it private or share it for feedback. The first capstone submission is your finished project. See the full [Capstone Project requirements](README.md) for the final submission checklist and peer-review rubric.
 
 ---
 

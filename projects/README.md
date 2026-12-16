@@ -30,9 +30,13 @@ Bring your own records: a CSV or JSONL file with an id column. Records go in, ge
 
 For Standard capstones, use the [11-area peer-review rubric](#peer-review-rubric). To pass, submit your project, earn a sufficient total score, review your peers' projects and share your work publicly.
 
+## Optional proposal
+
+Use the [Capstone Proposal Template](proposal-template.md) to plan your idea or ask for feedback in Slack. No proposal submission or deadline is required. The first capstone submission is your finished project.
+
 ## Timeline
 
-* Start: Module 1 (three weeks, Mon 16 Nov – Sun 6 Dec 2026) — pick your records, get the first GPU generation working, and fill in the [Capstone Proposal Template](proposal-template.md)
+* Start: Module 1 (three weeks, Mon 16 Nov – Sun 6 Dec 2026) — pick your records and get the first GPU generation working
 * Modules 2–4 (weekly): Mon 7 – Sun 27 Dec 2026
 * Teaching ends: Sun 27 Dec 2026
 * Attempt 1: submit by 15 Jan 2027; complete peer reviews by 22 Jan 2027
