@@ -16,11 +16,9 @@ The [project ideas](ideas.md) can help you choose a problem for either track. Us
 - Process a batch of 100 input records for images and audio or 10 for video. Store the generated media in object storage.
 - Evaluate quality against human-labelled examples. Compare your judge with those labels and report a baseline.
 - Trace each run and report its success rate, p95 time per asset and cost per accepted asset. Set a service level objective (SLO) and check whether your run meets it.
-- Publish the source code under the MIT licence. Document how to call the model APIs and connect to object storage. The course examples use an OpenAI-compatible API for LLM calls and an S3-compatible API for storing and retrieving media.
+- Document how to call the model APIs and connect to object storage.
+- Publish the source code under the MIT licence.
 
-### What goes into a batch
-
-An input record is one item your system processes, such as a product that needs an ad or a podcast episode that needs a teaser. For a product ad, a row could have a unique ID, product name, image URL and a short brief. Put the items in a CSV or JSONL file with an ID for each item. Include a small sample in your repository that a reviewer can run.
 
 ## Research requirements
 
@@ -62,15 +60,15 @@ Focus on the criteria that best fit your project. What counts is the total score
 
 ### Standard evaluation criteria
 
-Reviewers score 11 criteria from 0 to 2, up to 22 points. Image, audio and video each have their own score. A project can pass with fewer than three types of media if it earns the required total.
+Reviewers score 11 criteria from 0 to 2, up to 22 points. You should use at least 2 our of 3 media types.
 
 #### Problem description
 
-* 0: The submission gives no problem description.
-* 1: The submission describes the problem, but leaves the intended audience or the purpose of the media unclear.
-* 2: The submission explains who needs the media, what each run produces and what that media helps them do.
+* 0: Problem is not described
+* 1: Problem is described but shortly or not clearly
+* 2: Problem is well described and it's clear what the problem the project solves
 
-#### System
+#### End-to-End System on Nebius Serverless AI
 
 * 0: There is no working end-to-end system that takes records in and produces media out on Nebius Serverless AI.
 * 1: A working pipeline runs on Nebius Serverless AI, but the batch is incomplete (fewer records than required, or only part of the path works).
