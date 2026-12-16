@@ -58,7 +58,6 @@ Focus on the criteria that best fit your project. What counts is the total score
 
 - [Standard evaluation criteria](#standard-evaluation-criteria)
 - [Research evaluation criteria](#research-evaluation-criteria)
-- [Presentation and learning in public](#presentation-and-learning-in-public)
 
 ### Standard evaluation criteria
 
@@ -124,30 +123,52 @@ Reviewers score 11 criteria from 0 to 2, up to 22 points. You should use at leas
 * 1: The code is public, but versions, prompts or inputs are not pinned enough to replay the run.
 * 2: The public MIT repository includes pinned versions, inputs, and instructions to reproduce the run, including how to configure the model API and object storage.
 
-#### Presentation
+<a name="presentation-and-learning-in-public"></a>
 
-See [Presentation and learning in public](#presentation-and-learning-in-public) for the 0, 1 and 2 point descriptions.
+#### Sharing your project
 
-## Research evaluation criteria
+* 0: The participant has not published a post or write-up about the project.
+* 1: The participant published a post about the project on social media.
+* 2: The participant published a detailed blog post about the project and shared a link to it on social media.
 
-Use this scale for the experiment. The first five criteria each award 0 points for missing evidence, 2 for partial evidence and 4 for the evidence described below. Presentation is scored from 0 to 2. The maximum for the track is 22 points.
+If you share your project publicly, include the links in your submission. Tell readers what you made, how you built or tested it and what you learned. Show sample outputs and link to your repository.
 
-| Criterion | What earns 4 points |
-| --- | --- |
-| Question and hypothesis | You state a testable hypothesis and explain the practical decision it informs. |
-| Baseline and comparison | Both runs use the same inputs. You isolate the change you want to test and explain any confounding differences. |
-| Executed experiment | You show the runs and example media outputs from both. You explain how you chose the sample. |
-| Measurements | You report quality and at least one measure of cost, latency or GPU memory. Your results show how each run performed. |
-| Reproducibility and conclusions | Your public repository has the inputs or a reproducible sample, pinned settings and run instructions. Your conclusions follow from the evidence and explain its limits. |
+### Research evaluation criteria
 
-See [Presentation and learning in public](#presentation-and-learning-in-public) for the Presentation score.
+Reviewers award 0, 2 or 4 points for each experiment criterion. Sharing your project is worth up to 2 points. The maximum is 22 points.
 
-## Presentation and learning in public
+#### Question and hypothesis
 
-Presentation scores how you share your project publicly. Include links to your blog post and social post in your submission so reviewers can find them.
+* 0: The submission does not state a research question or a hypothesis.
+* 2: The submission gives a question or hypothesis, but it is unclear how to test it or what decision it informs.
+* 4: The submission states a testable hypothesis and explains the practical decision its results inform.
 
-- 0 points: You haven't published a post or write-up about the project.
-- 1 point: You published a post about the project on social media.
-- 2 points: You published a detailed blog post about the project and shared a link to it on social media.
+#### Baseline and comparison
 
-In the blog post, explain the problem or research question, how you built or tested the system, what it produced, and what you learned. Include sample media or screenshots and link to the project repository. Reviewers should be able to open the blog post and the social post.
+* 0: The submission provides no baseline or comparison.
+* 2: The submission compares two runs, but differences in inputs or settings make the tested change hard to isolate.
+* 4: Both runs use the same inputs. The submission isolates the tested change and explains any confounding differences.
+
+#### Executed experiment
+
+* 0: The submission provides no evidence of a media generation experiment.
+* 2: The submission shows an experiment, but it lacks example outputs from one run or an explanation of how the sample was chosen.
+* 4: The submission shows both runs and example media outputs from each, and explains how the sample was chosen.
+
+#### Measurements
+
+* 0: The submission reports no measurements for the comparison.
+* 2: The submission reports some measurements, but omits quality or a resource measure, or gives no comparable results for both runs.
+* 4: The submission reports quality and at least one measure of cost, latency or GPU memory, and shows the results for each run.
+
+#### Reproducibility and conclusions
+
+* 0: The submission provides neither reproducible experiment material nor conclusions based on results.
+* 2: The repository or conclusions are incomplete. A reviewer is missing inputs, settings, instructions or an explanation of the experiment's limits.
+* 4: The public repository includes the inputs or a reproducible sample, pinned settings and run instructions. The conclusions follow from the evidence and explain its limits.
+
+#### Sharing your project
+
+* 0: The participant has not published a post or write-up about the project.
+* 1: The participant published a post about the project on social media.
+* 2: The participant published a detailed blog post about the project and shared a link to it on social media.
