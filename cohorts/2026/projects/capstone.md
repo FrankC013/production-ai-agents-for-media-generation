@@ -1,6 +1,6 @@
 # Capstone Project: Production Multimodal Agent
 
-Build a project that generates media and publish the source code. You can run your capstone on Nebius Serverless AI, your own GPU hardware, or another provider. The same review criteria apply regardless of where you run it. The [optional Capstone Proposal Template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md) helps you plan. The first submission is your finished capstone. See the [two project tracks](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks).
+Build a project that generates media on Nebius Serverless AI and publish the source code. The [optional Capstone Proposal Template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md) helps you plan. The first submission is your finished capstone. See the [two project tracks](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks).
 
 For the Standard track, your project needs:
 
@@ -10,7 +10,7 @@ For the Standard track, your project needs:
 * Evaluation: a golden set with human labels, the judge's verdicts compared with those labels, and a quality baseline
 * Observability: a trace per record, plus success rate, p95 time per asset and cost per accepted asset
 * An SLO with a pass/fail check and your go/no-go call
-* The code is open source (MIT), OpenAI- and S3-compatible
+* It runs on Nebius Serverless AI, and the code is open source (MIT), OpenAI- and S3-compatible
 
 Bring your own records: a CSV or JSONL file with an id column.
 

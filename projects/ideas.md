@@ -1,6 +1,6 @@
 # Project ideas
 
-Start with a task someone already does. Find out what media they need, what they start from and how they judge the result. Both tracks generate media. You can run your capstone on Nebius Serverless AI, your own GPU hardware, or another provider. See the [capstone tracks and rubric](README.md).
+Start with a task someone already does. Find out what media they need, what they start from and how they judge the result. For either track, run your project on Nebius Serverless AI and generate media. See the [capstone tracks and rubric](README.md).
 
 ## Standard project ideas
 
@@ -49,10 +49,10 @@ Find a task to automate.
 
 Plan a Standard project.
 
-> Help me turn [problem] into a Standard capstone. Suggest two GPU media models I can run on my chosen hardware or provider. Walk through one record from input to saved assets and tell me what the agent would check before accepting them. Identify where to save job state so I can resume a batch, and what I should measure as I scale up. Give me the smallest run I can try first.
+> Help me turn [problem] into a Standard capstone. Suggest two GPU media models I could run on Nebius Serverless AI. Walk through one record from input to saved assets and tell me what the agent would check before accepting them. Identify where to save job state so I can resume a batch, and what I should measure as I scale up. Give me the smallest run I can try first.
 
 Design a Research experiment.
 
-> Help me turn [problem] into a Research capstone that generates media on my chosen hardware or provider. Suggest one hypothesis, a baseline, one change to test and a set of inputs to reuse in both runs. Propose a quality check and a cost or latency measure. Say what results would support the hypothesis and what could make the comparison misleading.
+> Help me turn [problem] into a Research capstone that generates media on Nebius Serverless AI. Suggest one hypothesis, a baseline, one change to test and a set of inputs to reuse in both runs. Propose a quality check and a cost or latency measure. Say what results would support the hypothesis and what could make the comparison misleading.
 
 You can use the optional [capstone proposal template](proposal-template.md) to sketch your audience, a sample input and a quality check. You can change your idea as you learn. Bring your idea and any open questions to the [16 December Live Q&A](https://datatalks.club/events/475/production-ai-agents-live-qa-16-december-2026) at 17:00 CET.

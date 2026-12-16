@@ -143,7 +143,7 @@ Mon 21 - Sun 27 Dec 2026 · Measure → Improve → Understand → Decide
 
 ### [Capstone Project](/projects)
 
-Choose the Standard track to follow the course modules or the Research track to run a media generation experiment. In both tracks, generate media and share your work publicly. You can run your capstone on Nebius Serverless AI, your own GPU hardware, or another provider. The proposal template is optional. Submit your project by Fri 15 Jan 2027 and then review your peers' projects.
+Choose the Standard track to follow the course modules or the Research track to run a media generation experiment. In both tracks, generate media on Nebius Serverless AI and share your work publicly. Write your proposal in Module 1. Submit your project by Fri 15 Jan 2027 and then review your peers' projects.
 
 <p align="center">
   <img src="images/capstone-requirements.png" alt="Capstone requirements: an agent with 2+ tools, an async GPU workload, assets in object storage, an eval suite, tracing, an SLO, a cost report, and proof that a killed run resumes without redoing finished work" width="100%">
