@@ -4,7 +4,7 @@ Build a project that generates media and share it publicly. The capstone starts 
 
 ## Two tracks
 
-Pick one track for your capstone. In both tracks, run your project on Nebius Serverless AI and generate media (images, audio or video). Share your work publicly as open source.
+Pick one track for your capstone. In both tracks, generate media (images, audio or video) and share your work publicly as open source. You can run your capstone on Nebius Serverless AI, your own GPU hardware, or another provider. Describe your setup in the repository so reviewers can reproduce the run.
 
 * In the Standard track, follow the course modules and meet the [Standard requirements](#standard-requirements).
 * In the Research track, design your project around an experiment. For example, measure how model optimisation affects generation cost and quality. The course team still needs to confirm which Standard requirements you can relax in the Research track and whether reviewers will use a separate rubric.
@@ -19,7 +19,6 @@ Use the [project ideas and AI prompts](ideas.md) to choose a problem before the 
 * **Evaluation**: a golden set with human labels, the judge's verdicts compared with those labels, and a quality baseline for your run
 * **Observability**: a trace per record that answers "why this cost / why this long", plus success rate, p95 time per asset and cost per accepted asset for the run
 * **SLO**: per-run targets for success rate, p95 time per asset and cost per accepted asset, a pass/fail check and your go/no-go call
-* Run it on **Nebius Serverless AI** (Jobs, Endpoints) as the reference execution layer
 * Code is open-source (MIT), OpenAI- and S3-compatible
 
 ## Records
@@ -55,9 +54,9 @@ Peers score each area from 0 to 2. They award 0 points for each media type you l
 
 **System**
 
-* 0: There is no working end-to-end system that takes records in and produces media out on Nebius Serverless AI.
-* 1: A working pipeline runs on Nebius Serverless AI, but the batch is incomplete (fewer records than required, or only part of the path works).
-* 2: A production multimodal system runs on Nebius Serverless AI: records in, media out, and a batch of 100 image and audio records, or 10 video records.
+* 0: There is no working end-to-end system that takes records in and produces media out.
+* 1: Part of the pipeline works, or it produces media for fewer records than the required batch.
+* 2: A production multimodal system takes records in and produces media out, with a batch of 100 image and audio records, or 10 video records.
 
 **Agent**
 

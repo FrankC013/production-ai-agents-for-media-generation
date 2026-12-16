@@ -1,6 +1,6 @@
 # Optional Capstone Proposal Template (One Page)
 
-Copy this template if it helps you plan your capstone. You can keep it private or share it for feedback. The first capstone submission is your finished project. See the full [Capstone Project requirements](README.md) for the final submission checklist and peer-review rubric.
+Copy this template if it helps you plan your capstone. You can keep it private or share it for feedback. You can run your capstone on Nebius Serverless AI, your own GPU hardware, or another provider. The first capstone submission is your finished project. See the full [Capstone Project requirements](README.md) for the final submission checklist and peer-review rubric.
 
 ---
 

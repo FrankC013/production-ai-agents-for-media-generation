@@ -17,11 +17,11 @@ criteria:
   type: scale
   options:
   - points: 0
-    text: "There is no working end-to-end system that takes records in and produces media out on Nebius Serverless AI."
+    text: "There is no working end-to-end system that takes records in and produces media out."
   - points: 1
-    text: "A working pipeline runs on Nebius Serverless AI, but the batch is incomplete (fewer records than required, or only part of the path works)."
+    text: "Part of the pipeline works, or it produces media for fewer records than the required batch."
   - points: 2
-    text: "A production multimodal system runs on Nebius Serverless AI: records in, media out, and a batch of 100 image and audio records, or 10 video records."
+    text: "A production multimodal system takes records in and produces media out, with a batch of 100 image and audio records, or 10 video records."
 - id: agent
   title: Agent
   type: scale
