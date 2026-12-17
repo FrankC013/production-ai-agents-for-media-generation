@@ -54,7 +54,9 @@ See the [Standard evaluation criteria](https://datatalks.club/courses/production
 
 ### Research evaluation criteria
 
-Reviewers award 0, 2 or 4 points for each experiment criterion. Sharing your project is worth up to 2 points. The maximum is 22 points.
+This is our first time running the Research track. The evaluation criteria are a draft. Share what you want to test, how you would measure it, and which criteria are unclear or hard to apply in [#course-ai-mediagen](https://app.slack.com/client/T01ATQK62F8/C0CEG1BUDKL). We will use your feedback to adjust the criteria to fit the kinds of experiments you want to run.
+
+Reviewers award 0, 2 or 4 points for each of the five experiment criteria. Running the experiment on Nebius Serverless AI and sharing your project are each worth up to 2 points. The maximum is 24 points.
 
 #### Question and hypothesis
 
@@ -85,6 +87,11 @@ Reviewers award 0, 2 or 4 points for each experiment criterion. Sharing your pro
 * 0: The submission provides neither reproducible experiment material nor conclusions based on results.
 * 2: The repository or conclusions are incomplete. A reviewer is missing inputs, settings, instructions or an explanation of the experiment's limits.
 * 4: The public repository includes the inputs or a reproducible sample, pinned settings and run instructions. The conclusions follow from the evidence and explain its limits.
+
+#### Running the experiment on Nebius Serverless AI
+
+* 0: The submission does not show a media generation run on Nebius Serverless AI.
+* 2: The submission shows a run that generated media for the experiment on Nebius Serverless AI and identifies the Job or Endpoint used.
 
 <a name="presentation-and-learning-in-public"></a>
 
