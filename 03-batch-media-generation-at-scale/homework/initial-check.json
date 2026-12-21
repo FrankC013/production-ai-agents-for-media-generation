@@ -1,0 +1,97 @@
+{
+  "accepted_illustrations": 1,
+  "actual_wall_min": 8.8212,
+  "attempts": {
+    "first": {
+      "created": "2026-12-21T17:54:20.345671+00:00",
+      "elapsed_s": 479.2891,
+      "finished": "2026-12-21T18:02:19.634771+00:00",
+      "id": "aijob-e00w5qnke9bh1qdqtn",
+      "started": "2026-12-21T17:57:49.144196658Z",
+      "state": "CANCELLED"
+    }
+  },
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05",
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14"
+  ],
+  "completed_records": 14,
+  "ended_at": "2026-12-21T18:03:09.616284+00:00",
+  "generated_on_resume": null,
+  "gpu_usd": 0.27492555,
+  "job_ids": [
+    "aijob-e00w5qnke9bh1qdqtn"
+  ],
+  "job_timeout_minutes": 16,
+  "judge_model": "google/gemma-3-27b-it",
+  "judge_usd": 0.0004195,
+  "judge_usd_per_million": {
+    "input_per_m": 0.1,
+    "output_per_m": 0.3
+  },
+  "limits": {
+    "budget_usd": 2.0,
+    "min_acceptance": 0.4,
+    "spot_rate": 2.065,
+    "timeout_minutes": 40.0
+  },
+  "outcome": "acceptance_rate_below_minimum",
+  "peak_parallel_jobs": 1,
+  "records": 200,
+  "regenerated_count": null,
+  "reviewed_illustrations": 5,
+  "run_id": "hw3-winter-windows",
+  "spot_usd_per_hour": 2.065,
+  "tokens_in": 1948,
+  "tokens_out": 749,
+  "total_cost_usd": 0.275345,
+  "reviews": {
+    "k01": {
+      "group": "first",
+      "verdict": "RETRY",
+      "tokens_in": 388,
+      "tokens_out": 180,
+      "image_sha256": "478e647779768d04073ce277501b9fe00c400738208a192bfe56987874b0e650"
+    },
+    "k02": {
+      "group": "first",
+      "verdict": "RETRY",
+      "tokens_in": 392,
+      "tokens_out": 156,
+      "image_sha256": "631ee7f95a4818003fd47822e7a9972bfea26c3d23484a311e55acc0c1256c33"
+    },
+    "k03": {
+      "group": "first",
+      "verdict": "RETRY",
+      "tokens_in": 390,
+      "tokens_out": 252,
+      "image_sha256": "79c63f6263f8299f0393ffa5907408823d329d8e03901515580fd2861383bbb0"
+    },
+    "k04": {
+      "group": "first",
+      "verdict": "RETRY",
+      "tokens_in": 390,
+      "tokens_out": 139,
+      "image_sha256": "c381e1861d0067132c259da897cb9b9ff662ed63cd20e0c13e587b19e9f914db"
+    },
+    "k05": {
+      "group": "first",
+      "verdict": "PASS",
+      "tokens_in": 388,
+      "tokens_out": 22,
+      "image_sha256": "5bf69d8a539c486857858b83a48a2302ce8a57a2f0f8d84a6845e9f5ed7cd52e"
+    }
+  }
+}
