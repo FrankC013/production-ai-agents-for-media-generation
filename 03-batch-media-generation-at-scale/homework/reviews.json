@@ -1,0 +1,135 @@
+{
+  "k01": {
+    "group": "first",
+    "verdict": "PASS",
+    "tokens_in": 352,
+    "tokens_out": 20,
+    "image_sha256": "478e647779768d04073ce277501b9fe00c400738208a192bfe56987874b0e650"
+  },
+  "k02": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 354,
+    "tokens_out": 67,
+    "image_sha256": "631ee7f95a4818003fd47822e7a9972bfea26c3d23484a311e55acc0c1256c33"
+  },
+  "k03": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 353,
+    "tokens_out": 120,
+    "image_sha256": "79c63f6263f8299f0393ffa5907408823d329d8e03901515580fd2861383bbb0"
+  },
+  "k04": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 353,
+    "tokens_out": 116,
+    "image_sha256": "c381e1861d0067132c259da897cb9b9ff662ed63cd20e0c13e587b19e9f914db"
+  },
+  "k05": {
+    "group": "first",
+    "verdict": "PASS",
+    "tokens_in": 352,
+    "tokens_out": 22,
+    "image_sha256": "5bf69d8a539c486857858b83a48a2302ce8a57a2f0f8d84a6845e9f5ed7cd52e"
+  },
+  "k06": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 353,
+    "tokens_out": 92,
+    "image_sha256": "b392083e6d3774c0f983de8202f2edc527a52b79d80395f5dc5af3710f00b145"
+  },
+  "k07": {
+    "group": "first",
+    "verdict": "PASS",
+    "tokens_in": 353,
+    "tokens_out": 20,
+    "image_sha256": "ce198d10d48935a2e573ee96b4e16f81f98bce33dc19d417fccfa164a2501b9f"
+  },
+  "k08": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 352,
+    "tokens_out": 93,
+    "image_sha256": "7683a634ffd25396f5d682ceb92f7e79bfd71cd1750e31b38ec2e666332a52d4"
+  },
+  "k09": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 352,
+    "tokens_out": 91,
+    "image_sha256": "4aed85269dce7961a53fb66f453de59a0b884d01bbd8d1447b9b723ae02530c5"
+  },
+  "k10": {
+    "group": "first",
+    "verdict": "PASS",
+    "tokens_in": 353,
+    "tokens_out": 20,
+    "image_sha256": "d4958d8921d620a404a970e01d769db3610df50ad31abcb844eb6ca4900d5d95"
+  },
+  "k11": {
+    "group": "first",
+    "verdict": "PASS",
+    "tokens_in": 352,
+    "tokens_out": 22,
+    "image_sha256": "c2402dc563ab5927c5b154b338dd5eec0d578f6629fa6e9854bf075e004718f4"
+  },
+  "k12": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 352,
+    "tokens_out": 90,
+    "image_sha256": "451bdb2ef343af83b3dcefbb3ccf5a81b75c06366418d81683d672ccae99cc3a"
+  },
+  "k13": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 353,
+    "tokens_out": 51,
+    "image_sha256": "761199b0083846785bbd1a6823a92b7ff8918ea47be8565c5fb4cd318ef9a380"
+  },
+  "k14": {
+    "group": "first",
+    "verdict": "RETRY",
+    "tokens_in": 353,
+    "tokens_out": 109,
+    "image_sha256": "76fbba57b210e345d096c5b50665c38844e56563868c289ef21cdf12df3ca627"
+  },
+  "k15": {
+    "group": "resume",
+    "verdict": "RETRY",
+    "tokens_in": 352,
+    "tokens_out": 68,
+    "image_sha256": "0a481f5a0d9c0f7c0ad90f693bbfb55295c76aca0ca24d81502b2be5a79c86a8"
+  },
+  "k16": {
+    "group": "resume",
+    "verdict": "PASS",
+    "tokens_in": 352,
+    "tokens_out": 20,
+    "image_sha256": "fcc1c23db422a1ff8ab07224b96354193199b50d598ad9e3d6ff69867ee227aa"
+  },
+  "k17": {
+    "group": "resume",
+    "verdict": "PASS",
+    "tokens_in": 352,
+    "tokens_out": 19,
+    "image_sha256": "1ccd10d08eab05e0a2c6f8e3380b203964cbc1aad26d2f3bb03d06c2a0c91938"
+  },
+  "k18": {
+    "group": "resume",
+    "verdict": "RETRY",
+    "tokens_in": 352,
+    "tokens_out": 132,
+    "image_sha256": "d6b0147fbee97285361938d0f95d217c592c8595898522aaf1ecfa7d1a731b0b"
+  },
+  "k19": {
+    "group": "resume",
+    "verdict": "RETRY",
+    "tokens_in": 353,
+    "tokens_out": 161,
+    "image_sha256": "65930b8abafd134f336fe88ff90d77f220a2fbbc1c3ad94300bae8caca0de0a4"
+  }
+}
